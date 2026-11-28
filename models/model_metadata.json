@@ -1,0 +1,56 @@
+{
+  "model_name": "LogisticRegression (class_weight='balanced') + Engineered Feature Pipeline",
+  "model_version": "1.0.0",
+  "trained_at_utc": "2026-11-28T06:28:11.455652+00:00",
+  "sklearn_version": "1.9.1",
+  "random_state": 42,
+  "decision_threshold": 0.5,
+  "risk_policy": {
+    "low_risk_lt": 0.49,
+    "moderate_risk_range": [
+      0.49,
+      0.505
+    ],
+    "high_risk_gte": 0.505
+  },
+  "dataset_splits": {
+    "total_rows": 43895,
+    "train_rows": 26337,
+    "val_rows": 8779,
+    "test_rows": 8779
+  },
+  "required_input_columns": [
+    "gender",
+    "tenure",
+    "contract",
+    "monthly_charges",
+    "total_charges",
+    "internet_service",
+    "payment_method"
+  ],
+  "validation_metrics": {
+    "accuracy": 0.5132,
+    "precision": 0.3758,
+    "recall": 0.4847,
+    "f1": 0.4234,
+    "roc_auc": 0.5086
+  },
+  "frozen_test_metrics": {
+    "accuracy": 0.5039,
+    "precision": 0.3675,
+    "recall": 0.4791,
+    "f1": 0.416,
+    "roc_auc": 0.4949,
+    "confusion_matrix": [
+      [
+        2873,
+        2669
+      ],
+      [
+        1686,
+        1551
+      ]
+    ]
+  },
+  "limitations": "Synthetic/weak-signal dataset (ROC-AUC ~0.50). Probabilities reflect relative risk ranking under balanced class weighting rather than calibrated population churn rates."
+}

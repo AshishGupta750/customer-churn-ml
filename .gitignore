@@ -1,0 +1,32 @@
+.venv/
+__pycache__/
+*.pyc
+
+.ipynb_checkpoints/
+
+.env
+
+.DS_Store
+
+data/raw/*
+data/processed/*
+
+models/*.joblib
+
+*.db
+
+# Virtual environments & caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+
+# macOS & IDE files
+.DS_Store
+.vscode/
+
+# Keep trained model artifacts tracked for Streamlit deployment
+!models/churn_pipeline.joblib
+!models/model_metadata.json
